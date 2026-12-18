@@ -1,4 +1,4 @@
-# Advertisement Service
+# Advertisement Service Ponkratov_AA
 
 Сервис объявлений купли/продажи на FastAPI + SQLAlchemy + SQLite.
 
